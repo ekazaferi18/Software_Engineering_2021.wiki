@@ -4,7 +4,7 @@
 
 
 
-### **Week 1**
+### **Week 1** **(27 March - 2 April)**
 * Our group got picked
 * I was assigned the role of the client representative
 * Gave my idea for a supermarket delivery system.
