@@ -1,5 +1,6 @@
 # Week 2
 * I participated in the discussion for the various features and general structure of the project by presenting my ideas and opinions
+* Discussed about with other members about the spring framework as well as other frameworks that could be used in the project
 
 
 
