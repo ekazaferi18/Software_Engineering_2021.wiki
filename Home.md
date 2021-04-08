@@ -1,6 +1,11 @@
 ### Week 2 - April 7
 
 ***
+1. We got our GitHub page set up. 
+2. After some discussion we decided to change the initial project idea to a management and delivery system. 
+3. We talked about how the page would look, what features to implement.
+4. As for the framework as of now we thought of working with Spring for web. We are learning about it in the meantime. 
+5. We decided on the team name: MDS meaning Management and Delivery System.
 
 ### Week 1 - March 30
 
