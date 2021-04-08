@@ -1,4 +1,4 @@
-### **Week 2**  **3 - 9 April**
+### **Week 2**  **(3 - 9 April)**
 * Brainstorming ideas around what features to include in the project
 * Gave my thoughts around the framework to be used(JavaFX vs Spring)
 
