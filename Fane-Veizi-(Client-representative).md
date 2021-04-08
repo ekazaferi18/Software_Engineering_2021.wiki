@@ -1,4 +1,4 @@
-**### Week 2**
+### **Week 2**
 * Brainstorming ideas around what features to include in the project
 * Gave my thoughts around the framework to be used(JavaFX vs Spring)
 
