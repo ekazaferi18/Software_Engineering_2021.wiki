@@ -1,7 +1,6 @@
 ### Week 3 (10 - 16 April)
-
-
-
+* Started researching Java Spring
+* Started designing hand-drawn designs about our pages
 
 
 
