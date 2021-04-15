@@ -1,3 +1,10 @@
+### Week 4 - April 14
+
+***
+1. After contacting with the client, we started working on the requirements specification document preparing its first draft.
+2. We decided to start doing the design of our project pages. Each of us will make a drawing of how they think the pages should look like, after we decided on the features we will implement, and then in the next meeting we will pick the designs we like as a group.
+3. To work with JAVA with Spring web, we are still working on reading up about it, watching tutorials, trying out stuff, so that when we work with the code we have a good understanding of the framework in order to work smoothly with the project.
+
 ### Week 2 - April 7
 
 ***
