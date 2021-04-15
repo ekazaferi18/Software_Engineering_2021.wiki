@@ -1,3 +1,8 @@
+### Week 3 - April 14
+
+***
+This week I talked with the client and I asked about what they think of our system and if they could provide help with creating the inventory and any requirement they could have. Taking stuff like this into consideration I started working on the requirements specifications. I did some design for our pages and looked at some more information about Spring. I also looked over how we could make our User Case Activity (UML) diagrams for our system by watching other examples.
+
 ### Week 2 - April 7
 
 ***
