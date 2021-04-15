@@ -1,4 +1,4 @@
-### Week 4 - April 14
+### Week 3 - April 14
 
 ***
 1. After contacting with the client, we started working on the requirements specification document preparing its first draft.
