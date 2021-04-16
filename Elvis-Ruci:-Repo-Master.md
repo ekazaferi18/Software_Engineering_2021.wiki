@@ -1,10 +1,14 @@
-## Week 2 - 7th April
+## Week 3: 12th - 18th April
+* Since it was decided in the meeting that we held this week, I have been researching different designs as well as coming up with mockups for the different pages that our application will have.
+* I started learning about the Spring Framework, how to make basic pages as well as basic apis.
+
+
+## Week 2: 5th - 11th April
 * I participated in the discussion for the various features and general structure of the project by presenting my ideas and opinions
-* Discussed about with other members about the spring framework as well as other frameworks that could be used in the project
+* Discussed with other members about the spring framework as well as other frameworks that could be used in the project
 
 
-
-## Week 1 - 30th March
-* I participated in the meeting held for the discussion of tge project
+## Week 1: 29th March - 4th April
+* I participated in the meeting held for the discussion of the project
 * I was selected as the repo master, the person responsible for maintaining the repository
-* i gave my ideas and thoughts about the topic and the technologies that we can use for the project
+* I gave my ideas and thoughts about the topic and the technologies that we can use for the project
