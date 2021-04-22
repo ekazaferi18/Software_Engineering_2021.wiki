@@ -1,3 +1,8 @@
+### Week 4 - April 21
+
+***
+I worked on the requirements specification document along with the rest of the members. We held two meetings this week one for the requirements and one to discuss the design. After splitting the work of which pages we had to design, I had as an task to design the main pages of manager/admin. I made these designs and uploaded them. 
+
 ### Week 3 - April 14
 
 ***
