@@ -1,3 +1,8 @@
+### Week 4 (17 - 23 April)
+* Designed the pages for the manager's page when he opens employees/clients/economist.
+
+
+
 ### Week 3 (10 - 16 April)
 * Started researching Java Spring
 * Started designing hand-drawn designs about our pages
