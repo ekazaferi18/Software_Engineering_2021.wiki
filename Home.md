@@ -1,3 +1,10 @@
+### Week 4 - April 21
+
+***
+1. We continued to work on the requirements. We organized a meeting to discuss more detail about them and wrote the first draft.
+2. In the requirements we made changes to the access levels and the type of users.
+3. This week we focused also on the design of the interfaces for each level of users. We split the work and had a page or two each to design and draw by hand. These will be our guidelines to design them by code. 
+
 ### Week 3 - April 14
 
 ***
