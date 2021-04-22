@@ -1,3 +1,11 @@
+## Week 4 - April 22
+* I edited the "Requirement Specifications" document.
+* I was the moderator and recorder of the first meeting on this week.
+* I was assigned and sketched Client's Page.
+* I completed the meeting report of the second meeting.
+
+## Week 3 - April 14
+* Research about the framework we will use: Spring.
 ## Week 2 - April 7
 * I participated in the discussion about our project's features.
 * Discussed about what framework we should use.
