@@ -1,3 +1,7 @@
+## Week 4: 19th - 25th April
+* This week we had two meetings, on the first meeting we discussed the requirements, and on the second meeting, we discussed the design of the page.
+* I was tasked with designing the page for the delivery guys.
+
 ## Week 3: 12th - 18th April
 * Since it was decided in the meeting that we held this week, I have been researching different designs as well as coming up with mockups for the different pages that our application will have.
 * I started researching and learning about the Spring Framework, how to make basic pages as well as basic APIs as well as looking at what other technologies Spring offers that we might need to use in our application.
