@@ -1,3 +1,12 @@
+## Week 6 - May 6
+* I was assigned to create Client's user case diagrams.
+* I was assigned to create Client's scenarios.
+* I helped and edited the meeting report of the week.
+
+## Week 5 - April 26
+* Midterm exams
+
+
 ## Week 4 - April 22
 * I edited the "Requirement Specifications" document.
 * I was the moderator and recorder of the first meeting on this week.
@@ -6,10 +15,13 @@
 
 ## Week 3 - April 14
 * Research about the framework we will use: Spring.
+
 ## Week 2 - April 7
 * I participated in the discussion about our project's features.
 * Discussed about what framework we should use.
 * Reviewed the meeting report.
+
+
 ##  Week 1 - March 30
 * I was the moderator of the meeting.
 * I recorded the meeting.
