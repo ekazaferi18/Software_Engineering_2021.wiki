@@ -1,8 +1,10 @@
+### Week 6 (1 - 6 May)
+* Started working on use cases for manager
+* Started working on scenarios for our use cases
 
 
 
-
-### Week 5 (24-30 April)
+### Week 5 (24 - 30 April)
 * Midterm week
 
 
