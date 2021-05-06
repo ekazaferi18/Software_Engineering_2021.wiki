@@ -1,3 +1,9 @@
+### Week 6 - May 5
+
+***
+This week we worked on the next stage of the project. More specifically: Creating the database, use cases, scenarios, design of UML diagrams. We split the work among us based on our users and each member has one user who they draw the user case diagram and give 2 scenarios. 
+
+
 ### Week 5 - April 28
 
 ***
