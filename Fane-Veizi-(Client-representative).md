@@ -1,3 +1,11 @@
+
+
+
+
+### Week 5 (24-30 April)
+* Midterm week
+
+
 ### Week 4 (17 - 23 April)
 * Designed the pages for the manager's page when he opens employees/clients/economist.
 
