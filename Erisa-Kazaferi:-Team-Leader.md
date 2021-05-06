@@ -1,3 +1,8 @@
+### Week 6 - May 5
+
+***
+This week, after talking with the rest of the group and decided on the work flow, I assigned the users for each group member for the user case diagrams and scenarios. I had the economist and admin user case diagram and scenarios and I started working on them. 
+
 ### Week 5 - April 28
 
 ***
