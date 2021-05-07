@@ -5,7 +5,6 @@
     2. To create the user case diagram of the Delivery Person.
     3. To create a minimum of two scenarios for the Delivery Person. 
 
-
 ## Week 5: April 25th - May 2nd 
 * This week we did not work on the project as this was the midterms week.
 
