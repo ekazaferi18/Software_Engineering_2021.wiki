@@ -1,9 +1,10 @@
 ## Week 6: May 3rd - 6th
 * This week we had a meeting where we discussed the user case schemas, scenarios, and the database.
 * In this meeting the work was also divided among the members and the task that I have been given are: 
-1. To make an initial design of the database, which upon completion will be reviewed and changed as necessary.
-2. To create the user case diagram of the Delivery Person.
-3. To create a minimum of two scenarios for the Delivery Person. 
+    1. To make an initial design of the database, which upon completion will be reviewed and changed as necessary.
+    2. To create the user case diagram of the Delivery Person.
+    3. To create a minimum of two scenarios for the Delivery Person. 
+
 
 ## Week 5: April 25th - May 2nd 
 * This week we did not work on the project as this was the midterms week.
