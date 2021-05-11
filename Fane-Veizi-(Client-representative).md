@@ -1,4 +1,13 @@
-### Week 6 (1 - 6 May)
+### Week 7 (8 - 14 May)
+* Delivered use cases for Manager
+* Delivered use case scenarios for Manager
+* Delivered activity diagram for Manager
+* Delivered Collaboration diagram for Manager
+* Fixed some issues regarding database
+
+
+
+### Week 6 (1 - 7 May)
 * Started working on use cases for manager
 * Started working on scenarios for our use cases
 
