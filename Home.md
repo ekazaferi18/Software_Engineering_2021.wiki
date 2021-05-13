@@ -1,3 +1,8 @@
+### Week 7 - May 11
+
+***
+The main topic of this week was the database. We finished the database and the related diagrams to the database. In the meeting we went over the database to see if anything was missing. We talked about the diagrams more and we decided which diagrams to continue to work with, activity and collaboration everyone for the user assigned last week, as well as finishing up with the use case diagrams. After finishing with the diagrams we decided that our next task will be starting working with the code of the program. 
+
 ### Week 6 - May 5
 
 ***
