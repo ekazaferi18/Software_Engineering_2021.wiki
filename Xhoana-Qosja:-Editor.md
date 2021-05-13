@@ -1,3 +1,12 @@
+
+
+
+## Week 7 - May 11
+* Reviewed the database created.
+* Uploaded use case diagram and two scenarios about the Client-user.
+* I was assigned to work with Client's UML diagrams.
+* I filled the meeting report of the week.
+
 ## Week 6 - May 6
 * I was assigned to create Client's user case diagrams.
 * I was assigned to create Client's scenarios.
