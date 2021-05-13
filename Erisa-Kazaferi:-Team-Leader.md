@@ -1,3 +1,9 @@
+### Week 7 - May 11
+
+***
+I finished my work for the use diagrams of the admin and economist and delivered them. I worked with improving the database and finding if we were missing element. I suggested to continue working with the rest of the UML diagrams and after finishing that beginning our work with the code.
+
+
 ### Week 6 - May 5
 
 ***
