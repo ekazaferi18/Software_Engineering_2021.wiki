@@ -1,3 +1,7 @@
+## Week 7: May 10th - 16th
+* This week I created the initial database design as well as the initial schemas for it. After the initial design was reviewed by the other members and some minor changes were made, I uploaded it along with the corrected schemes.
+* This week I also worked on creating the user case diagram for the delivery person, after finishing it I also uploaded it.
+
 ## Week 6: May 3rd - 6th
 * This week we had a meeting where we discussed the user case schemas, scenarios, and the database.
 * In this meeting the work was also divided among the members and the task that I have been given are: 
