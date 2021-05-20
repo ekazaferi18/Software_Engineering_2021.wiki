@@ -1,3 +1,8 @@
+### Week 8 - May 18
+
+***
+This week I mainly worked on the diagrams as we discussed with the group and split the tasks. Firstly, I worked on some missing use case and activity diagrams from the previous week. Next I worked on the sequence and collaboration diagrams. We split them by user and I worked on the admin, client, cashier and delivery person sequence and collaboration diagrams. 
+
 ### Week 7 - May 11
 
 ***
