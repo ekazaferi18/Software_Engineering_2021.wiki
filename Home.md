@@ -1,3 +1,8 @@
+### Week 8 - May 18
+
+***
+This weeks main task was to finish most of the diagrams. We started with the use case diagrams and activity diagrams since last week and we were done with them this week. Next we did the DFD, Sequence and Collaboration diagram. We split the tasks among us and finished those diagrams. This week we decided to split the tasks to work on the rest of the diagrams: class, object, component, deployment and state chart diagrams. The work for these diagrams will start this week as well. 
+
 ### Week 7 - May 11
 
 ***
