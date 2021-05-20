@@ -1,3 +1,11 @@
+### Week 8 (15 - 21 May)
+* Fixed issues around activity diagrams
+* Delivered DFD diagrams
+
+
+
+
+
 ### Week 7 (8 - 14 May)
 * Delivered use cases for Manager
 * Delivered use case scenarios for Manager
