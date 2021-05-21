@@ -1,3 +1,7 @@
+## Week 8: May 17th - 23rd
+* This week Fane and I were tasked with working on the data flow diagrams which we managed to finish and have uploaded.
+* I also worked on the database code and diagrams in order to fix some problems that were noticed throughout the week.
+
 ## Week 7: May 10th - 16th
 * This week I created the initial database design as well as the initial schemas for it. After the initial design was reviewed by the other members and some minor changes were made, I uploaded it along with the corrected schemes.
 * This week I also worked on creating the user case diagram for the delivery person, after finishing it I also uploaded it.
