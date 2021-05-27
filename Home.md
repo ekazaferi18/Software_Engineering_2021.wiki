@@ -1,3 +1,8 @@
+### Week 9 - May 25
+
+***
+This week we mainly worked with diagrams. We split the tasks for the component, class, object and deployment diagrams and state charts. Erisa worked on the component diagram and the state charts for admin and economist. Xhoana worked on object diagram and the state charts for client and floor employee. Elvis worked on the class diagram and state charts for the delivery person and cashier. Fane worked on the deployment diagram and state charts for the manager and the general chart. Until the end of this week all the diagrams will be added and completed. Right after this we are working on coding the system and we are splitting it according to users. Firstly we will start with the general interfaces and log in as well as connecting the users with our database.
+
 ### Week 8 - May 18
 
 ***
