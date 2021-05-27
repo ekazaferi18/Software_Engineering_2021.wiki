@@ -1,3 +1,8 @@
+### Week 9 - May 25
+
+***
+This week I finished my tasks on the diagrams. I did the component diagram and fixed some errors on the collaboration diagrams. I also completed some of the previous diagrams that were uncomplete. 
+
 ### Week 8 - May 18
 
 ***
