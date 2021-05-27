@@ -1,3 +1,10 @@
+### Week 9 (22 - 28 May)
+* Delivered Deployment Diagram
+* Delivered State Charts
+* Fixed issues around Activity Diagrams
+
+
+
 ### Week 8 (15 - 21 May)
 * Fixed issues around activity diagrams
 * Delivered DFD diagrams
