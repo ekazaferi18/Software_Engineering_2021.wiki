@@ -1,3 +1,8 @@
+## Week 9: May 24th - 30th
+* This week I was tasked with and worked on the state diagrams for the cashier and the delivery person as well as with the creating of the class diagram. The diagrams aren't finished and have yet to be uploaded.
+* I also starting working on fixing the errors in the previous diagrams that were uploaded.
+
+
 ## Week 8: May 17th - 23rd
 * This week Fane and I were tasked with working on the data flow diagrams which we managed to finish and have uploaded.
 * I also worked on the database code and diagrams in order to fix some problems that were noticed throughout the week.
