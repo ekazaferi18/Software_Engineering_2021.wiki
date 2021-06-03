@@ -1,8 +1,12 @@
-
+## Week 9 - May 25
+* I was assigned and worked on Object Diagram.
+* I was assigned and worked on State charts for Client and Floor Employee.
+* I helped with the editing part of the meeting report. 
 
 ## Week 8 - May 18
 * I was assigned and worked on sequence diagrams for Manager, Economist, Floor Employee.
 * I was assigned and worked on collaboration diagrams for Manager, Economist and Floor Employee.
+* I helped in editing the meeting report.
 
 
 ## Week 7 - May 11
