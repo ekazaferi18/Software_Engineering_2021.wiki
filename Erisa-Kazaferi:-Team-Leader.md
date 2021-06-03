@@ -1,4 +1,9 @@
-### Week 9 - May 25
+### Week 10 - June 1
+
+***
+This week I mainly worked on finishing some diagrams and the second draft of the requirements specification which I uploaded. My task was to code the economists' page which I started and am continuously working on. 
+
+### Week 9 - May 25 
 
 ***
 This week I finished my tasks on the diagrams. I did the component diagram and fixed some errors on the collaboration diagrams. I also completed some of the previous diagrams that were uncomplete. 
