@@ -1,5 +1,9 @@
 
 
+## Week 8 - May 18
+* I was assigned and worked on sequence diagrams for Manager, Economist, Floor Employee.
+* I was assigned and worked on collaboration diagrams for Manager, Economist and Floor Employee.
+
 
 ## Week 7 - May 11
 * Reviewed the database created.
