@@ -1,3 +1,8 @@
+### Week 10 - June 1
+
+***
+This week we focused on the coding part of our project. We divided the work in 4 and decided that each one would take one user as a start. We decided on the users that would have more work: admin, manager, economist and client. We are working on the backend and frontend at the same time but focusing more on the backend as of now. We also finished the second draft of the requirements specification and added some finishing touches to the diagrams.
+
 ### Week 9 - May 25
 
 ***
