@@ -1,3 +1,6 @@
+## Week 9: May 31st - June 6th
+* This week I worked on the Manager's Functions and Page. I also started working on the log in functionality as well.
+
 ## Week 9: May 24th - 30th
 * This week I was tasked with and worked on the state diagrams for the cashier and the delivery person as well as with the creating of the class diagram. The diagrams aren't finished and have yet to be uploaded.
 * I also starting working on fixing the errors in the previous diagrams that were uploaded.
