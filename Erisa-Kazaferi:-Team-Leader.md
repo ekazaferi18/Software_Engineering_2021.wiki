@@ -1,3 +1,8 @@
+## Week 11 - June 8
+
+***
+In this week I worked a little on the task assigned last week, the economist page and functions. I made little progress but I am still actively working on it.
+
 ### Week 10 - June 1
 
 ***
