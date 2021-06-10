@@ -1,3 +1,8 @@
+### Week 11 - June 8
+
+***
+This week we just worked on the code individually. We then discussed what we had achieved with the code during the meeting and decided to continue working on the tasks assigned last week until those are completely done.
+
 ### Week 10 - June 1
 
 ***
