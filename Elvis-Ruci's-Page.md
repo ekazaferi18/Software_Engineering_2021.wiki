@@ -1,4 +1,7 @@
-## Week 9: May 31st - June 6th
+## Week  11: June 7th - 13th
+* This week I have worked mostly on the code, I have finished the login system and the role management system, I have also started working on the manager pages and have completed the initial integration of the UI. 
+
+## Week 10: May 31st - June 6th
 * This week I worked on the Manager's Functions and Page. I also started working on the log in functionality as well.
 
 ## Week 9: May 24th - 30th
