@@ -1,3 +1,9 @@
+## Week 11 - June 8
+* I continued working with the code for creating the web application.
+
+## Week 10 - June 1
+* I was assigned to code the client page so I installed and updated all the needed requirements for working in Spring framework in Java.
+
 ## Week 9 - May 25
 * I was assigned and worked on Object Diagram.
 * I was assigned and worked on State charts for Client and Floor Employee.
