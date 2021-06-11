@@ -1,3 +1,7 @@
+### Week 11 (5 - 11 June)
+* Continuing on completing functions 
+
+
 ### Week 10 (29 May - 4 June)
 * Working on creating functions for Admin
 
