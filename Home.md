@@ -1,3 +1,8 @@
+### Submission week
+
+***
+In the last week leading up to the submission of the project we worked on the final documentation of the project adding more elements to the requirements specification like the diagrams we have done in the past months, the implementation manual and user manual for the system and lastly the project planning. The most important part this last week has been the coding of the system as well as the implementation and testing.
+
 ### Week 11 - June 8
 
 ***
