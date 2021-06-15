@@ -1,4 +1,9 @@
-## Week 11 - June 8
+### Submission week
+
+***
+In this last week I mostly worked on the final documentation of the project adding elements to the requirements specification. I also made sure all the diagrams were uploaded. As for the coding I helped with the economist and cashier pages.
+
+### Week 11 - June 8
 
 ***
 In this week I worked a little on the task assigned last week, the economist page and functions. I made little progress but I am still actively working on it.
