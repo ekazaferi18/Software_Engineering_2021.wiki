@@ -1,3 +1,6 @@
+## Week  12: June 14th - 20th
+* This I have exclusively worked on the code and trying to make the pages that were assigned to me functional.
+
 ## Week  11: June 7th - 13th
 * This week I have worked mostly on the code, I have finished the login system and the role management system, I have also started working on the manager pages and have completed the initial integration of the UI. 
 
